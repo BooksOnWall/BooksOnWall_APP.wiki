@@ -4,41 +4,41 @@ please read the readme:
 
 for developers: 
 
-=> [Road Map ](/wiki/Roadmap)
+=> [Road Map ](/Roadmap)
 
-=> [Build Script](/wiki/Build+Script) here is the script to pre-build the framework :
+=> [Build Script](/Build+Script) here is the script to pre-build the framework :
 
-=> [Android build](/wiki/Android+build) here how to build the android version of the application
+=> [Android build](/Android+build) here how to build the android version of the application
 
-=> [List of dependencies](/wiki/Dependencies) that need to change xcode or android code
+=> [List of dependencies](/Dependencies) that need to change xcode or android code
 
-=> [Total Dependencies](/wiki/Total+Dependencies)
+=> [Total Dependencies](/Total+Dependencies)
 
-=> [Design](/wiki/Design)
+=> [Design](/Design)
 
-=> [Audio & Video Formats](/wiki/Audio+and+Video+Formats)
+=> [Audio & Video Formats](/Audio+and+Video+Formats)
 
-=> [Tools](/wiki/Tools)
+=> [Tools](/Tools)
 
-=> [Translations](/wiki/Translations)
+=> [Translations](/Translations)
 
-=> [Release and Debug versions](/wiki/Release+and+Debug+versions)
+=> [Release and Debug versions](/Release+and+Debug+versions)
 
-=> [ViroVideo](/wiki/ViroVideo)
+=> [ViroVideo](/ViroVideo)
 
-=> [ViroAudio](/wiki/ViroAudio)
+=> [ViroAudio](/ViroAudio)
 
-=> [Maps and geolocalized navigation](/wiki/Maps+and+geolocalized+navigation)
+=> [Maps and geolocalized navigation](/Maps+and+geolocalized+navigation)
 
-=> [Button and navigation](/wiki/Viro+Button+and+navigation)
+=> [Button and navigation](/Viro+Button+and+navigation)
 
-=> [Offline Mode](/wiki/Offline+Mode)
+=> [Offline Mode](/Offline+Mode)
 
-=> [AR Scenes types: ](/wiki/AR+Scenes+types)
+=> [AR Scenes types: ](/AR+Scenes+types)
 
-=> [Portal](/wiki/Portal)
+=> [Portal](/Portal)
 
-=> [Beta Testers](/wiki/Beta+Testers)
+=> [Beta Testers](/Beta+Testers)
 
 ## Devices compatibles with ARCore 
     android: https://developers.google.com/ar/discover/supported-devices#android_play
