@@ -6,39 +6,39 @@ for developers:
 
 => [Road Map ](Roadmap)
 
-=> [Build Script](/Build+Script) here is the script to pre-build the framework :
+=> [Build Script](Build+Script) here is the script to pre-build the framework :
 
-=> [Android build](/Android+build) here how to build the android version of the application
+=> [Android build](Android+build) here how to build the android version of the application
 
-=> [List of dependencies](/Dependencies) that need to change xcode or android code
+=> [List of dependencies](Dependencies) that need to change xcode or android code
 
-=> [Total Dependencies](/Total+Dependencies)
+=> [Total Dependencies](Total+Dependencies)
 
-=> [Design](/Design)
+=> [Design](Design)
 
-=> [Audio & Video Formats](/Audio+and+Video+Formats)
+=> [Audio & Video Formats](Audio+and+Video+Formats)
 
-=> [Tools](/Tools)
+=> [Tools](Tools)
 
-=> [Translations](/Translations)
+=> [Translations](Translations)
 
-=> [Release and Debug versions](/Release+and+Debug+versions)
+=> [Release and Debug versions](Release+and+Debug+versions)
 
-=> [ViroVideo](/ViroVideo)
+=> [ViroVideo](ViroVideo)
 
-=> [ViroAudio](/ViroAudio)
+=> [ViroAudio](ViroAudio)
 
-=> [Maps and geolocalized navigation](/Maps+and+geolocalized+navigation)
+=> [Maps and geolocalized navigation](Maps+and+geolocalized+navigation)
 
-=> [Button and navigation](/Viro+Button+and+navigation)
+=> [Button and navigation](Viro+Button+and+navigation)
 
-=> [Offline Mode](/Offline+Mode)
+=> [Offline Mode](Offline+Mode)
 
-=> [AR Scenes types: ](/AR+Scenes+types)
+=> [AR Scenes types: ](AR+Scenes+types)
 
-=> [Portal](/Portal)
+=> [Portal](Portal)
 
-=> [Beta Testers](/Beta+Testers)
+=> [Beta Testers](Beta+Testers)
 
 ## Devices compatibles with ARCore 
     android: https://developers.google.com/ar/discover/supported-devices#android_play
